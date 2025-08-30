@@ -1,0 +1,222 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI',sans-serif, Tahoma, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #e6dcdc63;
+    padding: 10px 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.title-container {
+    display: flex;
+    align-items: center; 
+}
+
+.header h1 {
+    margin: 0; 
+    font-size: 30px;
+    color: #1f1e1e;
+}
+
+.header img {
+    width: 40px; 
+    height: auto;
+    margin-left: 25px; 
+}
+
+/*Botones Inicio - Adopta - Unete*/
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.buttons button {
+    border: none;
+    border-radius: 4px;
+    padding: 5px 25px;
+    cursor: pointer;
+    font-size: 14px;
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+/* Estilo para el botón de "Inicio" */
+.buttons .inicio {
+    background-color: #ffc107;
+}
+
+.buttons .inicio:hover {
+    background-color: #e0a800;
+}
+
+/* Estilo para el botón de "Adopta" */
+.buttons .adopt {
+    background-color: #28a745; 
+}
+
+.buttons .adopt:hover {
+    background-color: #218838;
+}
+
+/* Estilo para el botón de "Unete" */
+.buttons .unete {
+    background-color: #27a1aa; 
+}
+
+.buttons .unete:hover {
+    background-color: #1f7e8f;
+}
+
+/* Contenedores para controlar la altura y el ancho de la imagen */
+.image-container {
+    width: 100vw;
+    height: 50vh; 
+    position: relative; 
+    overflow: hidden;
+}
+
+/* Estilo de la imagen */
+.image-container img {
+    width: 100%;
+    height: 100%; 
+    object-fit: cover; 
+    opacity: 0.7; 
+}
+
+/* Estilo del del texto dentro de la imagen */
+.text-overlay {
+    position: absolute;
+    top: 30%; 
+    left: 50px; 
+    transform: translateY(-50%); 
+    color: rgb(15, 15, 15); 
+    font-size: 1.5rem; 
+    padding: 50px; 
+    border-radius: 8px; 
+    max-width: 50%; 
+}
+
+/* Estilo del título */
+.text-overlay h2 {
+    font-weight: bold;
+    font-style: italic;
+    font-size: 2rem; 
+    margin-bottom: 40px; 
+}
+
+/* Estilo del párrafo */
+.text-overlay p {
+    font-size: 1.3rem; 
+    line-height: 1.5; 
+    max-width: 400px;
+    text-align: justify;
+    margin: 0 auto;
+}
+
+/* Contenedor de los cuadros */
+.contenedor-cuadros {
+    display: flex; 
+    justify-content: center; 
+    align-items: stretch; 
+    gap: 20px; 
+    padding-top: 15px;
+    padding-bottom: 40px;
+}
+
+/* Estilo de los cuadros */
+.primer-container, .segundo-container, .tercero-container, .cuarto-container {
+    width: 18%;
+    min-width: 250px; 
+    max-width: 350px; 
+    padding: 15px; 
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    overflow: hidden; 
+}
+
+/* Imagen del cuadro */
+.primer-container img, .segundo-container img, .tercero-container img, .cuarto-container img {
+    width: 100%; 
+    height: 45%;
+    border-radius: 10px;
+    margin-bottom: 15px; 
+}
+
+/* Estilo del título */
+.primer-container h2, .segundo-container h2, .tercero-container h2, .cuarto-container h2 {
+    font-weight: bold;
+    font-style: italic;
+    font-size: 1.8rem;
+    margin: 10px 0; 
+    color: #333;
+    display: inline-block;
+    border-bottom: 2px solid #e3ec64; 
+    padding-bottom: 5px; 
+}
+
+/* Estilo del párrafo */
+.primer-container p, .segundo-container p, .tercero-container p, .cuarto-container p {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #555;
+    text-align: justify;
+    margin-top: 0; 
+    margin-bottom: 0; 
+    flex-grow: 1;
+}
+
+/* Estilo de las características */
+.primer-container .caracteristicas, 
+.segundo-container .caracteristicas, 
+.tercero-container .caracteristicas, 
+.cuarto-container .caracteristicas {
+    list-style-type: none; 
+    padding: 0; 
+    margin: 10px 0; 
+    text-align: left; 
+}
+
+/* Estilo de cada ítem */
+.primer-container .caracteristicas li,
+.segundo-container .caracteristicas li,
+.tercero-container .caracteristicas li,
+.cuarto-container .caracteristicas li {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #555; 
+}
+
+/* Estilo de los títulos en la lista */
+.primer-container .caracteristicas li strong,
+.segundo-container .caracteristicas li strong,
+.tercero-container .caracteristicas li strong,
+.cuarto-container .caracteristicas li strong {
+    font-weight: bold;
+    color: #333; 
+}
+
+/* Contenedor de los segundos cuadros */
+.contenedor-segundo-cuadros {
+    display: flex; 
+    justify-content: center; 
+    align-items: stretch; 
+    gap: 20px; 
+    padding-top: 15px;
+    padding-bottom: 40px; 
+}

@@ -1,0 +1,266 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI',sans-serif, Tahoma, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #e6dcdc63;
+    padding: 10px 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.title-container {
+    display: flex;
+    align-items: center; 
+}
+
+.header h1 {
+    margin: 0; 
+    font-size: 30px;
+    color: #1f1e1e;
+}
+
+.header img {
+    width: 40px; 
+    height: auto;
+    margin-left: 25px; 
+}
+
+
+/*Botones Inicio - Adopta - Unete*/
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.buttons button {
+    border: none;
+    border-radius: 4px;
+    padding: 5px 25px;
+    cursor: pointer;
+    font-size: 14px;
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+/* Estilo para el botón de "Inicio" */
+.buttons .inicio {
+    background-color: #ffc107; /* Amarillo */
+}
+
+.buttons .inicio:hover {
+    background-color: #e0a800;
+}
+
+/* Estilo para el botón de "Adopta" */
+.buttons .adopt {
+    background-color: #28a745; /* Verde */
+}
+
+.buttons .adopt:hover {
+    background-color: #218838;
+}
+
+/* Estilo para el botón de "Unete" */
+.buttons .unete {
+    background-color: #27a1aa; /* Verde */
+}
+
+.buttons .unete:hover {
+    background-color: #1f7e8f;
+}
+/* Contenedor para controlar la altura y el ancho de la imagen */
+.image-container {
+    width: 100vw;
+    height: 50vh; 
+    position: relative; 
+    overflow: hidden;
+}
+
+/* Estilo de la imagen */
+.image-container img {
+    width: 100%;
+    height: 100%; 
+    object-fit: cover; 
+    opacity: 0.7; 
+}
+
+/* Estilo del contenedor del texto dentro de la imagen */
+.text-overlay {
+    position: absolute;
+    top: 30%; 
+    left: auto; 
+    right: 50px;
+    transform: translateY(-50%); 
+    color: rgb(15, 15, 15); 
+    font-size: 1.5rem; 
+    padding: 50px; 
+    border-radius: 8px; 
+    max-width: 50%; 
+    text-align: right;
+}
+
+/* Estilo del título */
+.text-overlay h2 {
+    font-weight: bold;
+    font-style: italic;
+    font-size: 2rem; 
+    margin-bottom: 30px; 
+}
+
+/* Estilo del párrafo */
+.text-overlay p {
+    font-size: 1.3rem; 
+    line-height: 1.5; 
+    max-width: 500px;
+    text-align: justify;
+    margin: 0 auto;
+}
+
+/* Contenedor principal */
+.socios-container {
+    text-align: center; 
+    margin: 0 auto; 
+    max-width: 800px; 
+    padding: 20px;
+    
+}
+
+/* Título con línea elegante */
+.socios-container h2 {
+    font-weight: bold;
+    font-style: italic;
+    font-size: 2rem; 
+    margin-bottom: 10px;
+    position: relative;
+    display: inline-block; 
+    display: inline-block; 
+    border-bottom: 2px solid #e3ec64; 
+    padding-bottom: 5px; 
+}
+
+/* Párrafo */
+.socios-container p {
+    font-size: 1.2rem; 
+    line-height: 1.6; 
+    margin-top: 20px;
+    text-align: justify;
+}
+
+
+/* Contenedor de los cuadros */
+.contenedor-cuadros {
+    display: flex;
+    justify-content: center; 
+    align-items: stretch; 
+    gap: 20px; 
+    padding-top: 15px;
+    padding-bottom: 20px; 
+}
+
+/* Estilo de los cuadros */
+.apadrinador-container, .voluntario-container, .colaborador-container {
+    width: 18%; 
+    min-width: 250px;
+    max-width: 350px; 
+    padding: 15px; 
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    overflow: hidden;
+}
+
+/* Imagen del cuadro */
+.apadrinador-container img, .voluntario-container img, .colaborador-container img {
+    width: 100%;
+    height: 45%; 
+    border-radius: 10px;
+    margin-bottom: 15px; 
+}
+
+/* Estilo del título */
+.apadrinador-container h2, .voluntario-container h2, .colaborador-container h2 {
+    font-weight: bold;
+    font-style: italic;
+    font-size: 1.8rem;
+    margin: 10px 0; 
+    color: #333;
+    display: inline-block;
+    border-bottom: 2px solid #e3ec64; 
+    padding-bottom: 5px; 
+}
+
+/* Estilo del párrafo */
+.apadrinador-container p, .voluntario-container p, .colaborador-container p {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #555;
+    text-align: justify;
+    margin-top: 0; 
+    margin-bottom: 0; 
+    flex-grow: 1; 
+}
+
+/* Formulario */ 
+.mini-formulario {
+    max-width: 400px;
+    margin: 0 auto 40px auto; 
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+}
+
+.mini-formulario h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.mini-formulario label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.mini-formulario input, .mini-formulario select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.mini-formulario button {
+    width: 100%;
+    padding: 10px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.mini-formulario button:hover {
+    background-color: #218838;
+}
